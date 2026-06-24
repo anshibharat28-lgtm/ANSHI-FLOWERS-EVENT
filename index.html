@@ -1,0 +1,497 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Anshi Flowers Event & Decoration – Premium floral decoration and event styling in Noida, Ghaziabad. Weddings, birthdays, corporate events, and more.">
+<meta name="keywords" content="flower decoration Noida, event decoration Ghaziabad, wedding decoration Gaur City, floral decoration UP, Anshi Flowers">
+<title>Anshi Flowers Event & Decoration | Noida, Ghaziabad</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+  :root {
+    --blush: #f5ece8; --petal: #e8c9bc; --rose: #c4614a;
+    --deep: #3a1f1a; --sage: #7a8c6e; --cream: #fdf8f5;
+    --text: #2e1a17; --muted: #7a6460;
+  }
+  html { scroll-behavior: smooth; }
+  body { font-family: 'DM Sans', sans-serif; background: var(--cream); color: var(--text); overflow-x: hidden; }
+
+  /* NAV */
+  nav {
+    position: fixed; top: 0; left: 0; width: 100%; z-index: 100;
+    display: flex; justify-content: space-between; align-items: center;
+    padding: 16px 6vw;
+    background: rgba(253,248,245,0.94); backdrop-filter: blur(10px);
+    border-bottom: 1px solid var(--petal);
+    transition: box-shadow 0.3s;
+  }
+  .nav-logo { font-family: 'Cormorant Garamond', serif; font-size: 1.3rem; font-weight: 600; color: var(--deep); letter-spacing: 0.02em; line-height: 1.2; }
+  .nav-logo span { display: block; font-size: 0.68rem; font-weight: 300; letter-spacing: 0.18em; color: var(--muted); text-transform: uppercase; font-family: 'DM Sans', sans-serif; }
+  .nav-links { display: flex; gap: 2.2rem; list-style: none; }
+  .nav-links a { text-decoration: none; font-size: 0.82rem; font-weight: 400; letter-spacing: 0.06em; color: var(--muted); text-transform: uppercase; transition: color 0.2s; }
+  .nav-links a:hover { color: var(--rose); }
+  .nav-right { display: flex; gap: 0.8rem; align-items: center; }
+  .btn-wa {
+    background: #25D366; color: #fff; padding: 9px 18px; border-radius: 2px;
+    font-size: 0.78rem; letter-spacing: 0.08em; text-transform: uppercase;
+    text-decoration: none; font-weight: 500; transition: background 0.2s;
+    display: flex; align-items: center; gap: 6px;
+  }
+  .btn-wa:hover { background: #1fba57; }
+  .btn-wa svg { width: 15px; height: 15px; fill: #fff; }
+  .nav-call { background: var(--rose); color: #fff; padding: 9px 18px; border-radius: 2px; font-size: 0.78rem; letter-spacing: 0.08em; text-transform: uppercase; text-decoration: none; font-weight: 500; transition: background 0.2s; }
+  .nav-call:hover { background: var(--deep); }
+  .hamburger { display: none; flex-direction: column; gap: 5px; cursor: pointer; background: none; border: none; padding: 4px; }
+  .hamburger span { display: block; width: 22px; height: 1.5px; background: var(--deep); }
+
+  /* HERO */
+  #hero { min-height: 100vh; display: grid; grid-template-columns: 1fr 1fr; padding-top: 72px; }
+  .hero-left { display: flex; flex-direction: column; justify-content: center; padding: 5vw 4vw 5vw 7vw; }
+  .hero-eyebrow { font-size: 0.72rem; letter-spacing: 0.22em; text-transform: uppercase; color: var(--rose); font-weight: 500; margin-bottom: 1.4rem; display: flex; align-items: center; gap: 10px; }
+  .hero-eyebrow::before { content: ''; display: block; width: 28px; height: 1px; background: var(--rose); }
+  h1 { font-family: 'Cormorant Garamond', serif; font-size: clamp(2.6rem, 4.5vw, 4.8rem); font-weight: 300; line-height: 1.1; color: var(--deep); margin-bottom: 1.4rem; }
+  h1 em { font-style: italic; color: var(--rose); }
+  .hero-desc { font-size: 0.97rem; line-height: 1.75; color: var(--muted); max-width: 420px; margin-bottom: 2.5rem; font-weight: 300; }
+  .hero-btns { display: flex; gap: 1rem; flex-wrap: wrap; }
+  .btn-primary { background: var(--rose); color: #fff; padding: 13px 28px; border-radius: 2px; font-size: 0.82rem; letter-spacing: 0.1em; text-transform: uppercase; text-decoration: none; font-weight: 500; transition: background 0.2s; }
+  .btn-primary:hover { background: var(--deep); }
+  .btn-outline { border: 1px solid var(--petal); color: var(--deep); padding: 13px 28px; border-radius: 2px; font-size: 0.82rem; letter-spacing: 0.1em; text-transform: uppercase; text-decoration: none; font-weight: 400; transition: all 0.2s; }
+  .btn-outline:hover { border-color: var(--rose); color: var(--rose); }
+  .hero-right { background: var(--blush); display: flex; flex-direction: column; justify-content: flex-end; overflow: hidden; position: relative; }
+  .hero-floral-bg { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; overflow: hidden; }
+  .floral-svg { width: 100%; height: 100%; opacity: 0.15; }
+  .hero-card { position: relative; z-index: 2; background: rgba(255,255,255,0.85); backdrop-filter: blur(6px); margin: 2rem; border-radius: 4px; padding: 1.8rem 2rem; border-top: 3px solid var(--rose); }
+  .hero-card h3 { font-family: 'Cormorant Garamond', serif; font-size: 1.2rem; font-weight: 600; color: var(--deep); margin-bottom: 0.9rem; }
+  .hero-services-list { display: flex; flex-direction: column; gap: 0.45rem; list-style: none; }
+  .hero-services-list li { font-size: 0.83rem; color: var(--muted); display: flex; align-items: center; gap: 8px; }
+  .hero-services-list li::before { content: '✦'; color: var(--rose); font-size: 0.55rem; }
+
+  /* WA FLOAT */
+  .wa-float {
+    position: fixed; bottom: 24px; right: 24px; z-index: 999;
+    background: #25D366; color: #fff;
+    width: 56px; height: 56px; border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    box-shadow: 0 4px 20px rgba(37,211,102,0.45);
+    text-decoration: none; transition: transform 0.2s, box-shadow 0.2s;
+    animation: waPulse 2.5s infinite;
+  }
+  .wa-float:hover { transform: scale(1.08); box-shadow: 0 6px 28px rgba(37,211,102,0.6); }
+  .wa-float svg { width: 28px; height: 28px; fill: #fff; }
+  @keyframes waPulse {
+    0%,100% { box-shadow: 0 4px 20px rgba(37,211,102,0.45); }
+    50% { box-shadow: 0 4px 30px rgba(37,211,102,0.7), 0 0 0 8px rgba(37,211,102,0.12); }
+  }
+
+  /* STRIP */
+  .strip { background: var(--deep); color: var(--petal); padding: 1rem 6vw; display: flex; gap: 3rem; justify-content: center; flex-wrap: wrap; }
+  .strip-item { font-size: 0.78rem; letter-spacing: 0.14em; text-transform: uppercase; white-space: nowrap; display: flex; align-items: center; gap: 8px; opacity: 0.85; }
+  .strip-item span { color: var(--rose); }
+
+  /* SECTIONS */
+  section { padding: 5.5rem 6vw; }
+  .section-label { font-size: 0.72rem; letter-spacing: 0.22em; color: var(--rose); text-transform: uppercase; font-weight: 500; margin-bottom: 0.8rem; display: flex; align-items: center; gap: 10px; }
+  .section-label::before { content: ''; display: block; width: 28px; height: 1px; background: var(--rose); }
+  h2 { font-family: 'Cormorant Garamond', serif; font-size: clamp(1.9rem, 3.2vw, 3rem); font-weight: 300; line-height: 1.15; color: var(--deep); }
+  h2 em { font-style: italic; color: var(--rose); }
+
+  /* GALLERY — real photos */
+  #gallery { background: var(--cream); }
+  .gallery-header { max-width: 520px; margin-bottom: 2.5rem; }
+  .gallery-header p { margin-top: 0.8rem; font-size: 0.93rem; color: var(--muted); line-height: 1.6; font-weight: 300; }
+  .gallery-grid {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr 1fr;
+    grid-template-rows: 260px 260px;
+    gap: 8px;
+  }
+  .gal-item { border-radius: 3px; overflow: hidden; position: relative; }
+  .gal-item:first-child { grid-row: 1 / 3; }
+  .gal-item img { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform 0.5s ease; }
+  .gal-item:hover img { transform: scale(1.04); }
+  .gal-label { position: absolute; bottom: 0; left: 0; right: 0; background: linear-gradient(transparent, rgba(58,31,26,0.72)); padding: 2rem 1rem 0.9rem; font-size: 0.75rem; letter-spacing: 0.12em; text-transform: uppercase; color: rgba(255,255,255,0.92); }
+
+  /* SERVICES */
+  #services { background: var(--blush); }
+  .services-header { max-width: 520px; margin-bottom: 3rem; }
+  .services-header p { margin-top: 0.8rem; font-size: 0.93rem; line-height: 1.7; color: var(--muted); font-weight: 300; }
+  .services-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 1.5px; background: var(--petal); border: 1.5px solid var(--petal); }
+  .service-card { background: var(--cream); padding: 2rem 1.8rem; transition: background 0.25s; }
+  .service-card:hover { background: #fff; }
+  .service-icon { width: 40px; height: 40px; border: 1px solid var(--petal); border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 1.15rem; margin-bottom: 1.1rem; }
+  .service-card h3 { font-family: 'Cormorant Garamond', serif; font-size: 1.25rem; font-weight: 600; color: var(--deep); margin-bottom: 0.45rem; }
+  .service-card p { font-size: 0.83rem; line-height: 1.65; color: var(--muted); font-weight: 300; }
+
+  /* WHY */
+  #why { background: var(--cream); display: grid; grid-template-columns: 1fr 1fr; gap: 6vw; align-items: center; }
+  .why-content > p { font-size: 0.93rem; line-height: 1.75; color: var(--muted); font-weight: 300; margin: 1rem 0 2.2rem; }
+  .why-points { display: flex; flex-direction: column; gap: 1.4rem; }
+  .why-point { display: flex; gap: 1.2rem; align-items: flex-start; }
+  .why-num { font-family: 'Cormorant Garamond', serif; font-size: 2rem; font-weight: 300; color: var(--petal); line-height: 1; min-width: 36px; }
+  .why-point-text h4 { font-size: 0.88rem; font-weight: 500; color: var(--deep); margin-bottom: 0.2rem; }
+  .why-point-text p { font-size: 0.82rem; color: var(--muted); line-height: 1.6; font-weight: 300; }
+  .why-visual { background: var(--deep); border-radius: 4px; padding: 3rem 2.5rem; position: relative; overflow: hidden; min-height: 400px; display: flex; flex-direction: column; justify-content: flex-end; }
+  .why-visual-bg { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; opacity: 0.07; }
+  .stats-grid { position: relative; z-index: 1; display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; }
+  .stat-num { font-family: 'Cormorant Garamond', serif; font-size: 2.8rem; font-weight: 300; color: var(--petal); line-height: 1; }
+  .stat-label { font-size: 0.7rem; letter-spacing: 0.14em; text-transform: uppercase; color: rgba(255,255,255,0.4); margin-top: 0.25rem; }
+
+  /* TESTIMONIALS */
+  #testimonials { background: var(--blush); }
+  .test-header { max-width: 520px; margin-bottom: 3rem; }
+  .test-header p { margin-top: 0.8rem; font-size: 0.93rem; color: var(--muted); line-height: 1.6; font-weight: 300; }
+  .testimonials-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1.5rem; }
+  .tcard {
+    background: var(--cream); border-radius: 4px; padding: 2rem;
+    border-bottom: 3px solid var(--petal); transition: border-color 0.2s, transform 0.25s;
+  }
+  .tcard:hover { border-color: var(--rose); transform: translateY(-3px); }
+  .tcard-top { display: flex; align-items: center; gap: 1rem; margin-bottom: 1.2rem; }
+  .tcard-photo { width: 52px; height: 52px; border-radius: 50%; object-fit: cover; border: 2px solid var(--petal); flex-shrink: 0; }
+  .tcard-photo-placeholder {
+    width: 52px; height: 52px; border-radius: 50%;
+    background: var(--rose); display: flex; align-items: center; justify-content: center;
+    font-family: 'Cormorant Garamond', serif; font-size: 1.4rem; color: #fff; font-weight: 600;
+    flex-shrink: 0; border: 2px solid var(--petal);
+  }
+  .tcard-name { font-weight: 500; font-size: 0.9rem; color: var(--deep); }
+  .tcard-event { font-size: 0.75rem; color: var(--muted); letter-spacing: 0.06em; margin-top: 0.15rem; }
+  .tcard-stars { color: var(--rose); font-size: 0.85rem; letter-spacing: 2px; margin-bottom: 0.8rem; }
+  .tcard-text { font-size: 0.87rem; line-height: 1.7; color: var(--muted); font-weight: 300; font-style: italic; }
+  .tcard-text::before { content: '"'; font-family: 'Cormorant Garamond', serif; font-size: 2.5rem; color: var(--petal); line-height: 0.5; display: block; margin-bottom: 0.5rem; }
+
+  /* CONTACT */
+  #contact { background: var(--deep); color: var(--petal); display: grid; grid-template-columns: 1fr 1fr; gap: 6vw; align-items: start; }
+  #contact .section-label { color: var(--petal); opacity: 0.6; }
+  #contact .section-label::before { background: var(--petal); opacity: 0.4; }
+  #contact h2 { color: #fff; margin-bottom: 1rem; }
+  .contact-left > p { font-size: 0.93rem; line-height: 1.75; color: rgba(255,255,255,0.5); font-weight: 300; margin-bottom: 2.2rem; max-width: 420px; }
+  .contact-info-list { list-style: none; display: flex; flex-direction: column; gap: 1.2rem; }
+  .contact-info-list li { display: flex; gap: 1rem; align-items: flex-start; }
+  .ci-icon { width: 36px; height: 36px; border: 1px solid rgba(255,255,255,0.12); border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 0.95rem; flex-shrink: 0; margin-top: 1px; }
+  .ci-text span { display: block; font-size: 0.68rem; letter-spacing: 0.14em; text-transform: uppercase; color: rgba(255,255,255,0.35); margin-bottom: 0.12rem; }
+  .ci-text a, .ci-text p { color: rgba(255,255,255,0.78); font-size: 0.87rem; text-decoration: none; line-height: 1.55; font-weight: 300; }
+  .ci-text a:hover { color: var(--petal); }
+  .contact-right { display: flex; flex-direction: column; gap: 1.2rem; }
+  .cta-big {
+    display: flex; flex-direction: column; align-items: center; justify-content: center;
+    gap: 0.6rem; padding: 2.5rem 2rem; border-radius: 4px; text-decoration: none;
+    text-align: center; transition: transform 0.2s, box-shadow 0.2s;
+  }
+  .cta-big:hover { transform: translateY(-3px); }
+  .cta-wa { background: #25D366; }
+  .cta-call { background: var(--rose); }
+  .cta-big .cta-icon { font-size: 2rem; }
+  .cta-big .cta-label { font-size: 0.72rem; letter-spacing: 0.16em; text-transform: uppercase; color: rgba(255,255,255,0.75); }
+  .cta-big .cta-num { font-family: 'Cormorant Garamond', serif; font-size: 1.8rem; font-weight: 300; color: #fff; }
+  .cta-big .cta-sub { font-size: 0.78rem; color: rgba(255,255,255,0.65); }
+
+  /* FOOTER */
+  footer { background: #1e0f0d; padding: 1.8rem 6vw; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 0.8rem; border-top: 1px solid rgba(255,255,255,0.05); }
+  footer p { font-size: 0.78rem; color: rgba(255,255,255,0.3); font-weight: 300; }
+  .footer-logo { font-family: 'Cormorant Garamond', serif; font-size: 1.1rem; font-weight: 600; color: rgba(255,255,255,0.5); }
+
+  /* REVEAL */
+  .reveal { opacity: 0; transform: translateY(22px); transition: opacity 0.6s ease, transform 0.6s ease; }
+  .reveal.visible { opacity: 1; transform: none; }
+
+  /* MOBILE */
+  @media (max-width: 860px) {
+    #hero { grid-template-columns: 1fr; }
+    .hero-right { min-height: 300px; }
+    .hero-left { padding: 2.5rem 6vw; }
+    #why, #contact { grid-template-columns: 1fr; }
+    .why-visual { min-height: 280px; }
+    .gallery-grid { grid-template-columns: 1fr 1fr; grid-template-rows: 180px 180px; }
+    .gal-item:first-child { grid-row: unset; }
+    .hamburger { display: flex; }
+    .nav-links { display: none; }
+    .nav-links.open { display: flex; flex-direction: column; position: absolute; top: 100%; left: 0; right: 0; background: var(--cream); padding: 1.5rem 6vw; border-bottom: 1px solid var(--petal); gap: 1.2rem; }
+  }
+</style>
+</head>
+<body>
+
+<!-- WHATSAPP FLOAT -->
+<a href="https://wa.me/919897215697?text=Hello%20Anshi%20Flowers%2C%20I%20want%20to%20enquire%20about%20event%20decoration." class="wa-float" target="_blank" rel="noopener" aria-label="WhatsApp Us">
+  <svg viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg"><path d="M16 0C7.163 0 0 7.163 0 16c0 2.837.742 5.5 2.037 7.818L0 32l8.385-2.012A15.93 15.93 0 0016 32c8.837 0 16-7.163 16-16S24.837 0 16 0zm0 29.333a13.28 13.28 0 01-6.76-1.843l-.485-.29-5.02 1.204 1.233-4.896-.317-.503A13.267 13.267 0 012.667 16C2.667 8.636 8.636 2.667 16 2.667S29.333 8.636 29.333 16 23.364 29.333 16 29.333zm7.26-9.927c-.398-.2-2.356-1.163-2.72-1.295-.365-.133-.63-.2-.896.2-.265.398-1.03 1.295-1.262 1.56-.232.265-.465.298-.863.1-.398-.2-1.68-.62-3.2-1.977-1.183-1.057-1.982-2.362-2.214-2.76-.232-.398-.025-.614.174-.812.179-.178.398-.465.597-.697.2-.233.265-.398.398-.664.133-.265.066-.498-.033-.697-.1-.2-.896-2.16-1.228-2.958-.323-.775-.65-.67-.896-.682l-.763-.013c-.265 0-.697.1-1.063.498-.365.398-1.395 1.362-1.395 3.322s1.428 3.852 1.628 4.117c.2.265 2.81 4.29 6.81 6.017.952.411 1.694.657 2.273.841.954.304 1.822.261 2.508.158.765-.113 2.356-.963 2.689-1.893.332-.93.332-1.727.232-1.893-.1-.165-.365-.265-.763-.465z"/></svg>
+</a>
+
+<!-- NAV -->
+<nav id="navbar">
+  <div class="nav-logo">Anshi Flowers<span>Event & Decoration</span></div>
+  <ul class="nav-links" id="navLinks">
+    <li><a href="#gallery">Gallery</a></li>
+    <li><a href="#services">Services</a></li>
+    <li><a href="#testimonials">Reviews</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+  <div class="nav-right">
+    <a href="https://wa.me/919897215697?text=Hello%20Anshi%20Flowers%2C%20I%20want%20to%20enquire%20about%20event%20decoration." class="btn-wa" target="_blank" rel="noopener">
+      <svg viewBox="0 0 32 32" xmlns="http://www.w3.org/2000/svg"><path d="M16 0C7.163 0 0 7.163 0 16c0 2.837.742 5.5 2.037 7.818L0 32l8.385-2.012A15.93 15.93 0 0016 32c8.837 0 16-7.163 16-16S24.837 0 16 0zm0 29.333a13.28 13.28 0 01-6.76-1.843l-.485-.29-5.02 1.204 1.233-4.896-.317-.503A13.267 13.267 0 012.667 16C2.667 8.636 8.636 2.667 16 2.667S29.333 8.636 29.333 16 23.364 29.333 16 29.333zm7.26-9.927c-.398-.2-2.356-1.163-2.72-1.295-.365-.133-.63-.2-.896.2-.265.398-1.03 1.295-1.262 1.56-.232.265-.465.298-.863.1-.398-.2-1.68-.62-3.2-1.977-1.183-1.057-1.982-2.362-2.214-2.76-.232-.398-.025-.614.174-.812.179-.178.398-.465.597-.697.2-.233.265-.398.398-.664.133-.265.066-.498-.033-.697-.1-.2-.896-2.16-1.228-2.958-.323-.775-.65-.67-.896-.682l-.763-.013c-.265 0-.697.1-1.063.498-.365.398-1.395 1.362-1.395 3.322s1.428 3.852 1.628 4.117c.2.265 2.81 4.29 6.81 6.017.952.411 1.694.657 2.273.841.954.304 1.822.261 2.508.158.765-.113 2.356-.963 2.689-1.893.332-.93.332-1.727.232-1.893-.1-.165-.365-.265-.763-.465z"/></svg>
+      WhatsApp
+    </a>
+    <a href="tel:9897215697" class="nav-call">Call Now</a>
+  </div>
+  <button class="hamburger" onclick="toggleMenu()" aria-label="Menu"><span></span><span></span><span></span></button>
+</nav>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-left">
+    <div class="hero-eyebrow reveal">Noida · Ghaziabad · NCR</div>
+    <h1 class="reveal">Every petal,<br><em>placed with</em><br>purpose.</h1>
+    <p class="hero-desc reveal">We turn your most important moments into blooming memories — weddings, birthdays, receptions, and everything in between.</p>
+    <div class="hero-btns reveal">
+      <a href="https://wa.me/919897215697?text=Hello%20Anshi%20Flowers%2C%20I%20want%20to%20book%20decoration%20for%20my%20event." class="btn-primary" target="_blank" rel="noopener">Book on WhatsApp</a>
+      <a href="#gallery" class="btn-outline">See Our Work</a>
+    </div>
+  </div>
+  <div class="hero-right">
+    <div class="hero-floral-bg">
+      <svg class="floral-svg" viewBox="0 0 600 600" xmlns="http://www.w3.org/2000/svg">
+        <g fill="none" stroke="#c4614a" stroke-width="1">
+          <circle cx="300" cy="300" r="220"/><circle cx="300" cy="300" r="160"/><circle cx="300" cy="300" r="100"/>
+          <path d="M300 80 Q380 190 300 300 Q220 190 300 80"/>
+          <path d="M300 80 Q380 190 300 300 Q220 190 300 80" transform="rotate(60,300,300)"/>
+          <path d="M300 80 Q380 190 300 300 Q220 190 300 80" transform="rotate(120,300,300)"/>
+          <path d="M300 80 Q380 190 300 300 Q220 190 300 80" transform="rotate(180,300,300)"/>
+          <path d="M300 80 Q380 190 300 300 Q220 190 300 80" transform="rotate(240,300,300)"/>
+          <path d="M300 80 Q380 190 300 300 Q220 190 300 80" transform="rotate(300,300,300)"/>
+          <line x1="300" y1="80" x2="300" y2="520"/>
+          <line x1="80" y1="300" x2="520" y2="300"/>
+          <line x1="145" y1="145" x2="455" y2="455"/>
+          <line x1="455" y1="145" x2="145" y2="455"/>
+        </g>
+      </svg>
+    </div>
+    <div class="hero-card reveal">
+      <h3>✦ What we create</h3>
+      <ul class="hero-services-list">
+        <li>Wedding & Reception Decoration</li>
+        <li>Birthday & Anniversary Setups</li>
+        <li>Stage & Mandap Floral Design</li>
+        <li>Car & Entrance Decoration</li>
+        <li>Haldi, Mehendi & Sangeet</li>
+        <li>Corporate & Social Events</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- STRIP -->
+<div class="strip">
+  <div class="strip-item"><span>✦</span> Same-Day Booking Available</div>
+  <div class="strip-item"><span>✦</span> Pan-NCR Delivery & Setup</div>
+  <div class="strip-item"><span>✦</span> Fresh Flowers Guaranteed</div>
+  <div class="strip-item"><span>✦</span> Custom Themes Welcome</div>
+</div>
+
+<!-- GALLERY -->
+<section id="gallery">
+  <div class="gallery-header reveal">
+    <div class="section-label">Our Work</div>
+    <h2>A glimpse of<br><em>what we create</em></h2>
+    <p>Real work, real events — each setup designed fresh for every client.</p>
+  </div>
+  <div class="gallery-grid reveal">
+    <div class="gal-item">
+      <img src="https://lh3.googleusercontent.com/gps-cs-s/APNQkAENkcfDABq7u4Sz9T7Y8xwJwSNN-tbGZbspO3BxGse-q3k7qcTqG8tvJuGHc58BqEY7eRu3ae6IUG0rWeOr-8Bh4tAr0h-HsRXdtRlCC_beO3GxSQTQoxUasrHAS47xyHDtSOl0MePczw4=s1360-w1360-h1020-rw" alt="Wedding Decoration by Anshi Flowers" loading="lazy">
+      <div class="gal-label">Wedding Stage</div>
+    </div>
+    <div class="gal-item">
+      <img src="https://lh3.googleusercontent.com/gps-cs-s/APNQkAHdA9DP3tw9ZHEDxLTQpPyVFNlM39-EFmA8eE07vVXNoECddp8_HaNsv9gNzbux7IJvw-iKAt3g45t7beSGq4a5bfkCwDe0JspRPaHxmfRn7M9q7hVYEbbbStBGpzCtsO84F_6Pbfc4APo=s1360-w1360-h1020-rw" alt="Floral Decoration by Anshi Flowers" loading="lazy">
+      <div class="gal-label">Floral Setup</div>
+    </div>
+    <div class="gal-item">
+      <img src="https://lh3.googleusercontent.com/gps-cs-s/APNQkAEZiLmcvja17sC1gaDDPIgtuUB8zW1cQUKu0DKHmximi3lvcILwCSyBEllTxXIWPukLz3zKWeNXEKyNZdOnJoYGysu93un48zgPocS9a_Nj-mOTXjAhDCQ3fShx31aDcPdEHIufbzujk7I=s1360-w1360-h1020-rw" alt="Event Decoration by Anshi Flowers" loading="lazy">
+      <div class="gal-label">Event Decoration</div>
+    </div>
+    <div class="gal-item">
+      <img src="https://lh3.googleusercontent.com/gps-cs-s/APNQkAHTc-AR-TghmQql3Q0_skjTgMeAWdRS8I2BgkGGsgAq_3ml-IakmYbTHLWODZS46rHlhSKx5Ya6xxImILb-IrtR7SEqxNH4Xq9sApzQ8nuoJKLG4f0qoyn8CQIhAE__kfEX-paZYKDhBTxU=s1360-w1360-h1020-rw" alt="Celebration Decoration by Anshi Flowers" loading="lazy">
+      <div class="gal-label">Celebration Setup</div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section id="services">
+  <div class="services-header reveal">
+    <div class="section-label">What We Do</div>
+    <h2>Decoration for every<br><em>celebration</em></h2>
+    <p>From intimate gatherings to grand weddings — every detail handled with care.</p>
+  </div>
+  <div class="services-grid">
+    <div class="service-card reveal"><div class="service-icon">💐</div><h3>Wedding Decoration</h3><p>Complete mandap, stage, and venue floral design tailored to your theme and colour palette.</p></div>
+    <div class="service-card reveal"><div class="service-icon">🎂</div><h3>Birthday Parties</h3><p>Balloon arches, flower walls, photo booths, and tablescape arrangements for all ages.</p></div>
+    <div class="service-card reveal"><div class="service-icon">🌸</div><h3>Haldi · Mehendi · Sangeet</h3><p>Vibrant floral setups and festive stage designs for every pre-wedding ritual.</p></div>
+    <div class="service-card reveal"><div class="service-icon">🚗</div><h3>Car Decoration</h3><p>Bridal car flower decoration using roses, carnations, and greenery — on time, every time.</p></div>
+    <div class="service-card reveal"><div class="service-icon">🏢</div><h3>Corporate Events</h3><p>Professional floral arrangements for product launches, award nights, and corporate galas.</p></div>
+    <div class="service-card reveal"><div class="service-icon">🎊</div><h3>Anniversary & Surprises</h3><p>Romantic room setups, petal trails, candle décor for special intimate moments.</p></div>
+    <div class="service-card reveal"><div class="service-icon">🌿</div><h3>Reception Styling</h3><p>Grand entrance arches, centrepieces, and ceiling installations that wow every guest.</p></div>
+    <div class="service-card reveal"><div class="service-icon">🎁</div><h3>Custom Themes</h3><p>Rajwada, boho, garden, minimal luxury — we bring any vision to life with fresh blooms.</p></div>
+  </div>
+</section>
+
+<!-- WHY US -->
+<section id="why">
+  <div class="why-content">
+    <div class="section-label reveal">Why Anshi Flowers</div>
+    <h2 class="reveal">Thoughtful work,<br><em>honest pricing</em></h2>
+    <p class="reveal">A Gaur City-based team that has decorated hundreds of venues across Noida and Ghaziabad. Our reputation is built on reliability and craft — nothing else.</p>
+    <div class="why-points">
+      <div class="why-point reveal"><div class="why-num">01</div><div class="why-point-text"><h4>Fresh Flowers, Every Time</h4><p>We source directly from local markets every morning — no stored or day-old arrangements.</p></div></div>
+      <div class="why-point reveal"><div class="why-num">02</div><div class="why-point-text"><h4>On-Time Setup, Always</h4><p>Our team arrives before guests do. We plan logistics so your event begins without stress.</p></div></div>
+      <div class="why-point reveal"><div class="why-num">03</div><div class="why-point-text"><h4>Transparent Quotes</h4><p>No hidden charges. What we quote is what you pay — call us and discuss your budget openly.</p></div></div>
+      <div class="why-point reveal"><div class="why-num">04</div><div class="why-point-text"><h4>Local, Trusted, Personal</h4><p>A team that knows the venues, lanes, and seasons of Noida-Ghaziabad better than anyone.</p></div></div>
+    </div>
+  </div>
+  <div class="why-visual reveal">
+    <div class="why-visual-bg">
+      <svg viewBox="0 0 400 400" xmlns="http://www.w3.org/2000/svg" width="100%" height="100%">
+        <g fill="none" stroke="#f5ece8" stroke-width="0.8">
+          <circle cx="200" cy="200" r="180"/><circle cx="200" cy="200" r="130"/><circle cx="200" cy="200" r="80"/>
+          <path d="M200 20 Q260 110 200 200 Q140 110 200 20"/>
+          <path d="M200 20 Q260 110 200 200 Q140 110 200 20" transform="rotate(72,200,200)"/>
+          <path d="M200 20 Q260 110 200 200 Q140 110 200 20" transform="rotate(144,200,200)"/>
+          <path d="M200 20 Q260 110 200 200 Q140 110 200 20" transform="rotate(216,200,200)"/>
+          <path d="M200 20 Q260 110 200 200 Q140 110 200 20" transform="rotate(288,200,200)"/>
+        </g>
+      </svg>
+    </div>
+    <div class="stats-grid">
+      <div class="stat"><div class="stat-num">500+</div><div class="stat-label">Events Decorated</div></div>
+      <div class="stat"><div class="stat-num">8+</div><div class="stat-label">Years Experience</div></div>
+      <div class="stat"><div class="stat-num">100%</div><div class="stat-label">Fresh Blooms</div></div>
+      <div class="stat"><div class="stat-num">24h</div><div class="stat-label">Booking Available</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIALS -->
+<section id="testimonials">
+  <div class="test-header reveal">
+    <div class="section-label">Customer Reviews</div>
+    <h2>What our clients<br><em>say about us</em></h2>
+    <p>Hundreds of happy families and couples — here's what some of them shared.</p>
+  </div>
+  <div class="testimonials-grid">
+    <div class="tcard reveal">
+      <div class="tcard-top">
+        <div class="tcard-photo-placeholder">P</div>
+        <div><div class="tcard-name">Priya Sharma</div><div class="tcard-event">Wedding · Noida</div></div>
+      </div>
+      <div class="tcard-stars">★★★★★</div>
+      <p class="tcard-text">Anshi Flowers ne humari wedding ko bilkul sapno jaisa bana diya. Stage decoration aur mandap ke flowers itne fresh the — saare guests ne tarif ki. Bahut bharosemand team hai.</p>
+    </div>
+    <div class="tcard reveal">
+      <div class="tcard-top">
+        <div class="tcard-photo-placeholder">R</div>
+        <div><div class="tcard-name">Rahul Verma</div><div class="tcard-event">Birthday Party · Ghaziabad</div></div>
+      </div>
+      <div class="tcard-stars">★★★★★</div>
+      <p class="tcard-text">My daughter's birthday was decorated so beautifully. Balloon arch, flower wall, everything was perfect. They came on time and set everything up neatly. Highly recommend!</p>
+    </div>
+    <div class="tcard reveal">
+      <div class="tcard-top">
+        <div class="tcard-photo-placeholder">S</div>
+        <div><div class="tcard-name">Sunita Agarwal</div><div class="tcard-event">Reception · Gaur City</div></div>
+      </div>
+      <div class="tcard-stars">★★★★★</div>
+      <p class="tcard-text">Reception ka decoration ekdum grand laga. Budget ke andar itna achha kaam kiya — honestly surprised tha. Anshi Flowers ka naam main apne sabhi dosto ko suggest karungi.</p>
+    </div>
+    <div class="tcard reveal">
+      <div class="tcard-top">
+        <div class="tcard-photo-placeholder">A</div>
+        <div><div class="tcard-name">Amit Gupta</div><div class="tcard-event">Sangeet · Noida</div></div>
+      </div>
+      <div class="tcard-stars">★★★★★</div>
+      <p class="tcard-text">Sangeet night ke liye stage decoration ne poora mahaul set kar diya. Colors, flowers, lighting arrangement — sab perfect tha. Very professional and cooperative team.</p>
+    </div>
+    <div class="tcard reveal">
+      <div class="tcard-top">
+        <div class="tcard-photo-placeholder">N</div>
+        <div><div class="tcard-name">Neha Joshi</div><div class="tcard-event">Anniversary · Ghaziabad</div></div>
+      </div>
+      <div class="tcard-stars">★★★★★</div>
+      <p class="tcard-text">Surprise anniversary setup for my parents was beyond expectations. Rose petals, candles, floral arch — it looked like a movie scene. They kept it secret and executed it flawlessly!</p>
+    </div>
+    <div class="tcard reveal">
+      <div class="tcard-top">
+        <div class="tcard-photo-placeholder">V</div>
+        <div><div class="tcard-name">Vikram Singh</div><div class="tcard-event">Haldi Ceremony · Noida</div></div>
+      </div>
+      <div class="tcard-stars">★★★★★</div>
+      <p class="tcard-text">Haldi setup ke liye marigold aur sunflower arrangement bahut vibrant tha. Photos itni achi aayi ki lagta hi nahi tha koi professional photographer nahi tha. Best value for money!</p>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+  <div class="contact-left">
+    <div class="section-label reveal">Get In Touch</div>
+    <h2 class="reveal">Let's make your<br><em>event bloom</em></h2>
+    <p class="reveal">Call, WhatsApp, or email us — we'll get back to you quickly with a no-obligation quote for your event.</p>
+    <ul class="contact-info-list reveal">
+      <li>
+        <div class="ci-icon">📞</div>
+        <div class="ci-text"><span>Phone</span><a href="tel:9897215697">+91 98972 15697</a></div>
+      </li>
+      <li>
+        <div class="ci-icon">💬</div>
+        <div class="ci-text"><span>WhatsApp</span><a href="https://wa.me/919897215697" target="_blank" rel="noopener">Chat on WhatsApp</a></div>
+      </li>
+      <li>
+        <div class="ci-icon">✉️</div>
+        <div class="ci-text"><span>Email</span><a href="mailto:anshibharat28@gmail.com">anshibharat28@gmail.com</a></div>
+      </li>
+      <li>
+        <div class="ci-icon">📍</div>
+        <div class="ci-text"><span>Address</span><p>Tigri Gol Chakkar, Gaur City, Tigri,<br>Nai Basti Dundahera, Noida,<br>Ghaziabad, UP – 201301</p></div>
+      </li>
+      <li>
+        <div class="ci-icon">🕐</div>
+        <div class="ci-text"><span>Hours</span><p>Mon – Sun: 8:00 AM – 9:00 PM</p></div>
+      </li>
+    </ul>
+  </div>
+  <div class="contact-right reveal">
+    <a href="https://wa.me/919897215697?text=Hello%20Anshi%20Flowers%2C%20I%20want%20to%20enquire%20about%20event%20decoration." class="cta-big cta-wa" target="_blank" rel="noopener">
+      <div class="cta-icon">💬</div>
+      <div class="cta-label">Chat with us on</div>
+      <div class="cta-num">WhatsApp</div>
+      <div class="cta-sub">Fastest response · Usually replies in minutes</div>
+    </a>
+    <a href="tel:9897215697" class="cta-big cta-call">
+      <div class="cta-icon">📞</div>
+      <div class="cta-label">Call us directly</div>
+      <div class="cta-num">+91 98972 15697</div>
+      <div class="cta-sub">Mon–Sun · 8 AM to 9 PM</div>
+    </a>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-logo">Anshi Flowers Event & Decoration</div>
+  <p>Gaur City, Noida · Ghaziabad, UP 201301</p>
+  <p>© 2025 Anshi Flowers. All rights reserved.</p>
+</footer>
+
+<script>
+  function toggleMenu() { document.getElementById('navLinks').classList.toggle('open'); }
+  const reveals = document.querySelectorAll('.reveal');
+  const observer = new IntersectionObserver(entries => {
+    entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); observer.unobserve(e.target); } });
+  }, { threshold: 0.1 });
+  reveals.forEach(el => observer.observe(el));
+  window.addEventListener('scroll', () => {
+    document.getElementById('navbar').style.boxShadow = window.scrollY > 40 ? '0 2px 20px rgba(58,31,26,0.09)' : 'none';
+  });
+</script>
+</body>
+</html>
